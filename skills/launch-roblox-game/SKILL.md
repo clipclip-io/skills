@@ -39,7 +39,7 @@ Players judge the game by its page before they play.
 - [ ] **Publish.** Studio, File > Publish, then one question: with no age-restricted content, the game opens to age-checked players 16+ in most regions. It needs an account in good standing, at least 2 days old, and an age check (facial age estimation or an ID). The Creator Hub's Publish settings > Manage Audience switches between Playtest and Public. Up to 5 never-released games a day.
 - [ ] **"Exclude from recommendations" stays off** (Audience, Advanced Settings), or Home won't recommend the game.
 - [ ] **A share link for each place the user posts**, made in the Creator Hub: each counts its visits and shows which channel brings players who stay.
-- [ ] **Under-16s come later.** Roblox Kids and Select need the creator's age check (an ID at 18+), 2-step verification, the full Maturity and Compliance Questionnaire rated Minimal to Moderate, a refundable 1,000 Robux fee per game (or two months of Roblox Plus), and 100 unique plays from highly engaged players within 60 days (Roblox began lowering it from 250 on 19 November 2026). Manage Audience shows the count. A refundable 50,000 Robux expedited review exists for timed launches.
+- [ ] **Under-16s come later.** Roblox Kids and Select need the creator's age check (an ID at 18+), 2-step verification, the full Content Ratings Questionnaire (Creator Hub, Publish settings > Content ratings) rated Minimal to Moderate, a refundable 1,000 Robux fee per game (or two months of Roblox Plus), and 100 unique plays from highly engaged players within 60 days (Roblox began lowering it from 250 on 19 November 2026). Manage Audience shows the count. A refundable 50,000 Robux expedited review exists for timed launches.
 
 ## 4. Week one: the first players
 
@@ -95,4 +95,4 @@ Checked on 27 November 2026 unless dated. The full guide, with every source link
 - Roblox DevForum: A simpler path to publish, plus invite early testers (12 October 2026, updated 19 November 2026); Recommended For You improvements (15 June 2026); Home recommendations now require a custom thumbnail (19 October 2026); YouTube videos removed from game pages (18 September 2026); Ads Manager benchmarks (20 November 2025) and updates (4 February and 7 May 2026); Kids and Select global launch (16 June 2026).
 - Roblox Q2 2026 earnings call; Hatchet, Roblox streamers and players (8 September 2025); ClipClip's chart study of game names (5 November 2026).
 
-Version 1.0, 27 November 2026, by ClipClip (https://clipclip.io), MIT license.
+Version 1.0.1, 27 November 2026, by ClipClip (https://clipclip.io), MIT license.
