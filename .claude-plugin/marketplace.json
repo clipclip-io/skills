@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Skills for people who make Roblox games with AI, by ClipClip.",
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "plugins": [
     {
       "name": "clipclip",
       "source": "./",
       "description": "Launch your Roblox game: a checklist from a finished game to its first month of players, with Roblox's 2026 rules. By ClipClip.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "ClipClip",
         "email": "support@clipclip.io"
