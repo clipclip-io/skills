@@ -1,13 +1,13 @@
 {
   "name": "clipclip",
-  "version": "1.0.3",
-  "description": "Launch your Roblox game: a checklist from a finished game to its first month of players, with Roblox's 2026 rules. By ClipClip.",
+  "version": "1.1.0",
+  "description": "Make and launch a Roblox game with AI: two checklists with Roblox's 2026 rules. From a game idea to a first version built in Roblox Studio, then from a finished game to its first month of players. By ClipClip.",
   "author": {
     "name": "ClipClip",
     "url": "https://clipclip.io"
   },
-  "homepage": "https://clipclip.io/guides/roblox-game-launch-checklist",
+  "homepage": "https://clipclip.io/guides",
   "repository": "https://github.com/clipclip-io/skills",
   "license": "MIT",
-  "keywords": ["roblox", "roblox-studio", "game-launch", "game-marketing", "checklist"]
+  "keywords": ["roblox", "roblox-studio", "game-development", "game-ideas", "game-launch", "game-marketing", "checklist"]
 }

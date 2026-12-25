@@ -10,7 +10,7 @@ A checklist for the weeks after a Roblox game is built, from the checks before r
 
 ## How to use it
 
-- Ask where the game stands (built, published, public, players already) and skip what's done.
+- Ask where the game stands (built, published, public, players already) and skip what's done. Nothing built yet? The make-roblox-game checklist, published beside this one, comes first.
 - Work phase by phase, a few items at a time. For each item: one line on why it matters, then do what you can yourself (read and fix the code; in Roblox Studio through its MCP server if it's connected), and give the user the exact clicks for what only they can do (the Creator Hub, uploads, the age check, payments, posting).
 - Where Roblox publishes no number, say so. Never promise players, views or revenue.
 
@@ -95,4 +95,4 @@ Checked on 27 November 2026 unless dated. The same checklist for people, with ev
 - Roblox DevForum: A simpler path to publish, plus invite early testers (12 October 2026, updated 19 November 2026); Recommended For You improvements (15 June 2026); Home recommendations now require a custom thumbnail (19 October 2026); YouTube videos removed from game pages (18 September 2026); Ads Manager benchmarks (20 November 2025) and updates (4 February and 7 May 2026); Kids and Select global launch (16 June 2026).
 - Roblox Q2 2026 earnings call; Hatchet, Roblox streamers and players (8 September 2025); ClipClip's chart study of game names (5 November 2026).
 
-Version 1.0.3, 11 December 2026, by ClipClip, MIT license.
+Version 1.1.0, 25 December 2026, by ClipClip, MIT license.
