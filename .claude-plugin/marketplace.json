@@ -12,7 +12,7 @@
     {
       "name": "clipclip",
       "source": "./plugins/clipclip",
-      "description": "Make and launch a Roblox game with AI: two checklists with Roblox's 2026 rules. From a game idea to a first version built in Roblox Studio, then from a finished game to its first month of players. By ClipClip.",
+      "description": "Pick a Roblox game idea you can finish, build it with Claude in Roblox Studio, then launch it, step by step. Two free checklists with Roblox's 2026 rules, from the idea to the first month of players. By ClipClip.",
       "version": "1.1.0",
       "author": {
         "name": "ClipClip",

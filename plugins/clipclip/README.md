@@ -15,7 +15,7 @@ Claude works through the checklist with you, does what it can in your code or in
 
 ## What's inside
 
-Two Markdown files. They run no code and need no permissions. Every fact carries the date it was checked, and a Roblox doc newer than the files wins.
+Two Markdown files. They run no code, need no permissions, and send no data anywhere. Every fact carries the date it was checked, and a Roblox doc newer than the files wins.
 
 ## If something is off
 
