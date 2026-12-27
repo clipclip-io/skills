@@ -91,4 +91,4 @@ Read on 25 December 2026 unless dated.
 - Roblox's Charts page: Top Trending and Up-and-Coming, by their own descriptions.
 - ClipClip's studies of the games on Roblox's charts: names (5 November 2026) and genres (6 November 2026).
 
-Version 1.1.0, 25 December 2026, by ClipClip, MIT license.
+Version 1.1.1, 27 December 2026, by ClipClip, MIT license.
