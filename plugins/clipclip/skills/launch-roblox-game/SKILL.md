@@ -97,4 +97,4 @@ Checked on 27 November 2026 unless dated. The same checklist for people, with ev
 - Roblox DevForum: A simpler path to publish, plus invite early testers (12 October 2026, updated 19 November 2026); Recommended For You improvements (15 June 2026); Home recommendations now require a custom thumbnail (19 October 2026); YouTube videos removed from game pages (18 September 2026); Ads Manager benchmarks (20 November 2025) and updates (4 February and 7 May 2026); Kids and Select global launch (16 June 2026).
 - Roblox Q2 2026 earnings call; Hatchet, Roblox streamers and players (8 September 2025); ClipClip's chart study of game names (5 November 2026).
 
-Version 1.2.1, 27 December 2026, by ClipClip, MIT license.
+Version 1.2.2, 27 December 2026, by ClipClip, MIT license.

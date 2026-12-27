@@ -22,7 +22,7 @@ Two text files. On their own they run no code, need no permissions and send noth
 
 ## The connector, and what it sends
 
-It's ClipClip's own server, https://mcp.clipclip.io/claude, listed in Claude's directory of connectors. This plugin doesn't contain it, and the checklists work without it.
+It's ClipClip's own server, listed in Claude's directory of connectors. This plugin doesn't contain it, and the checklists work without it.
 
 - **To use it:** search for ClipClip in Claude's directory of connectors and connect it, with a ClipClip account, free, for people 18 and older. Until you do, none of its tools run and nothing from your chat is sent.
 - **What it sends**, to ClipClip only: what Claude passes to its tools for you, like a game's link, how your game plays or your idea for a clip. Never the rest of your chat.
