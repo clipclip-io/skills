@@ -5,22 +5,22 @@
     "email": "support@clipclip.io"
   },
   "metadata": {
-    "description": "Checklists for people who make Roblox games with AI, by ClipClip.",
-    "version": "1.2.2"
+    "description": "Skills for people who make Roblox games with AI, by ClipClip.",
+    "version": "1.2.3"
   },
   "plugins": [
     {
       "name": "clipclip",
       "source": "./plugins/clipclip",
-      "description": "Pick a Roblox game idea you can finish, build it with Claude in Roblox Studio, then launch it, step by step. Two free checklists with Roblox's 2026 rules. They also use ClipClip's connector, if you add it: what's rising on Roblox today, a free check-up of any game's page, and your own game's clips and Roblox ads. By ClipClip.",
-      "version": "1.2.2",
+      "description": "Pick a Roblox game idea you can finish, build it with Claude in Roblox Studio, then launch it, step by step. Two free checklists with Roblox's 2026 rules, from the idea to the first month of players. By ClipClip.",
+      "version": "1.2.3",
       "author": {
         "name": "ClipClip",
         "url": "https://clipclip.io"
       },
       "homepage": "https://clipclip.io/guides",
       "license": "MIT",
-      "keywords": ["roblox", "roblox-studio", "game-development", "game-ideas", "game-launch", "game-marketing", "roblox-ads", "checklist"]
+      "keywords": ["roblox", "roblox-studio", "game-development", "game-ideas", "game-launch", "game-marketing", "checklist"]
     }
   ]
 }

@@ -23,8 +23,6 @@ Then ask for a Roblox game idea you can finish, or tell your assistant your game
 
 One Markdown file each. No scripts, no commands, nothing downloaded: the checklists run nothing and ask for no permissions. Roblox changes its rules often, so every fact carries the date it was checked; a Roblox doc newer than the file wins.
 
-At three steps, the checklists use ClipClip's connector, https://mcp.clipclip.io/claude, if you've connected it: optional, with a free ClipClip account. It reads what's rising on Roblox today, checks any Roblox game's page, and makes the clips and runs the Roblox ads of your own game. What it sends and what ClipClip keeps are in [the plugin's README](plugins/clipclip/README.md). It's in Claude's directory of connectors; for another assistant: [the ClipClip MCP](https://clipclip.io/mcp).
-
 ## Who makes it
 
 [ClipClip](https://clipclip.io), the all-in-one marketing platform for Roblox games. Each checklist names ClipClip as one option beside the free ways to make clips, thumbnails, an icon and a page video, and tells your assistant to say who makes it. ClipClip doesn't build games, and isn't affiliated with Roblox Corporation.
