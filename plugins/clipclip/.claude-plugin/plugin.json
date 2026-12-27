@@ -1,8 +1,8 @@
 {
   "name": "clipclip",
   "displayName": "ClipClip",
-  "version": "1.2.0",
-  "description": "Pick a Roblox game idea you can finish, build it with Claude in Roblox Studio, then launch it, step by step. Two free checklists with Roblox's 2026 rules, and ClipClip's connector if you want it: what's rising on Roblox today, a free check-up of any game's page, and your own game's clips and Roblox ads. By ClipClip.",
+  "version": "1.2.1",
+  "description": "Pick a Roblox game idea you can finish, build it with Claude in Roblox Studio, then launch it, step by step. Two free checklists with Roblox's 2026 rules. They also use ClipClip's connector, if you add it: what's rising on Roblox today, a free check-up of any game's page, and your own game's clips and Roblox ads. By ClipClip.",
   "author": {
     "name": "ClipClip",
     "url": "https://clipclip.io"

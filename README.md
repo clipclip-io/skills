@@ -11,7 +11,7 @@ The same steps for people, with every source linked: [how to make a Roblox game]
 
 ## Install
 
-- **Claude, the apps and Claude Code:** add [the ClipClip plugin from Claude's directory](https://claude.ai/customize/plugins/id/4e89550b-c30a-4e6b-a721-db1c0da7768a%40anthropic-plugin-directory?via=directory). It holds both checklists and ClipClip's connector.
+- **Claude, the apps and Claude Code:** add [the ClipClip plugin from Claude's directory](https://claude.ai/customize/plugins/id/4e89550b-c30a-4e6b-a721-db1c0da7768a%40anthropic-plugin-directory?via=directory). It holds both checklists.
 - **Claude Code, from this repository:** `/plugin marketplace add clipclip-io/skills`, then `/plugin install clipclip@clipclip`.
 - **Any agent, through the skills CLI** ([skills.sh](https://skills.sh)): `npx skills add clipclip-io/skills`.
 - **By hand:** copy the folders in `plugins/clipclip/skills` into your agent's skills folder: `.claude/skills/` (Claude Code), `.agents/skills/` (Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Goose and others), `.cursor/skills/`, `.github/skills/` or `.gemini/skills/`, in your project or in your home folder.
@@ -23,7 +23,7 @@ Then ask for a Roblox game idea you can finish, or tell your assistant your game
 
 One Markdown file each. No scripts, no commands, nothing downloaded: the checklists run nothing and ask for no permissions. Roblox changes its rules often, so every fact carries the date it was checked; a Roblox doc newer than the file wins.
 
-The Claude plugin also carries the address of ClipClip's connector, https://mcp.clipclip.io/claude: optional, with a free ClipClip account. It reads what's rising on Roblox today, checks any Roblox game's page, and makes the clips and runs the Roblox ads of your own game. What it sends and what ClipClip keeps are in [the plugin's README](plugins/clipclip/README.md). To connect ClipClip to another assistant: [the ClipClip MCP](https://clipclip.io/mcp).
+At three steps, the checklists use ClipClip's connector, https://mcp.clipclip.io/claude, if you've connected it: optional, with a free ClipClip account. It reads what's rising on Roblox today, checks any Roblox game's page, and makes the clips and runs the Roblox ads of your own game. What it sends and what ClipClip keeps are in [the plugin's README](plugins/clipclip/README.md). It's in Claude's directory of connectors; for another assistant: [the ClipClip MCP](https://clipclip.io/mcp).
 
 ## Who makes it
 
